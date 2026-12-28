@@ -1,14 +1,18 @@
 <h1 align="center">Hi there 👋, I'm Iuliia </h1>
 
 <p align="center">
-  <em>AI Research Engineer at Diabolocom · PhD Student in Computational Linguistics at Saarland University</em>
+  <em>AI Research Engineer at Diabolocom · PhD in Computational Linguistics (thesis submitted) at Saarland University</em>
+</p>
+
+<p align="center">
+  <a href="https://zaitova.com">zaitova.com</a>
 </p>
 
 ---
 
 ## 👩‍💻 About Me
 
-I'm an AI Research Engineer at [Diabolocom](https://www.diabolocom.com) and a PhD student in Computational Linguistics at Saarland University, with 5+ years of hands-on experience in applied machine learning for natural language and speech processing. In 2025 I also completed a 6 month internship as an Applied Scientist at Amazon. My research mostly focuses on:
+I'm an AI Research Engineer at [Diabolocom](https://www.diabolocom.com), with a PhD in Computational Linguistics (thesis submitted) at Saarland University and 5+ years of hands-on experience in applied machine learning for natural language and speech processing. In 2025 I also completed a 6 month internship as an Applied Scientist at Amazon. My research mostly focuses on:
 
 - 🧠 **Large Language Models**
 - 🌍 **Cross-lingual transfer**
@@ -52,7 +56,7 @@ I’m passionate about improving the performance of multilingual NLP systems by 
 
 - ✉️ Email: [iuliiazaitova@gmail.com](mailto:iuliiazaitova@gmail.com)  
 - 💼 LinkedIn: [linkedin.com/in/iuliia-zaitova-5178b9158](https://www.linkedin.com/in/iuliia-zaitova-5178b9158/)  
-- 🌐 Website: [iuliiazaitova.github.io](https://iuliiazaitova.github.io)
+- 🌐 Website: [zaitova.com](https://zaitova.com)
 
 ---
 
